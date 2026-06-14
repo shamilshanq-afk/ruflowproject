@@ -1,0 +1,7 @@
+# RuFlo local runtime state
+.claude-flow/daemon-state.json
+.claude-flow/daemon.pid
+.claude-flow/metrics/
+.claude-flow/security/
+.claude-flow/swarm/
+.swarm/
